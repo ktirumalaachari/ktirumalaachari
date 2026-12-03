@@ -225,7 +225,7 @@ text{font-family:'Segoe UI Variable Display','Segoe UI','SF Pro Display',Inter,s
 </g>
 
 <!-- 24 Hour Bars -->
-<rect class="b" x="112.4" y="449.1" width="26" height="22.9" rx="4" fill="url(#bar)" style="animation:k11 14.0s infinite"/>
+<rect class="b" x="112.4" y="443.4" width="26" height="28.6" rx="4" fill="url(#bar)" style="animation:k11 14.0s infinite"/>
 <rect class="b" x="155.2" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k12 14.0s infinite"/>
 <rect class="b" x="198.1" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k13 14.0s infinite"/>
 <rect class="b" x="240.9" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k14 14.0s infinite"/>
