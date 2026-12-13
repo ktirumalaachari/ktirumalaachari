@@ -173,7 +173,7 @@ text{font-family:'Segoe UI Variable Display','Segoe UI','SF Pro Display',Inter,s
 </g>
 <text x="472" y="229" text-anchor="middle" font-size="12" font-weight="600" fill="#8B94B3">days</text>
 <text x="574" y="174" font-size="19" font-weight="700" fill="#E8ECF8">Current streak</text>
-<text x="574" y="200" font-size="14" fill="#5EEAD4" font-weight="600">2 days</text>
+<text x="574" y="200" font-size="14" fill="#5EEAD4" font-weight="600">0 days</text>
 <text x="574" y="228" font-size="13" fill="#8B94B3">Longest streak: 4 days</text>
 
 <!-- Longest Streak -->
@@ -243,7 +243,7 @@ text{font-family:'Segoe UI Variable Display','Segoe UI','SF Pro Display',Inter,s
 <rect class="b" x="754.9" y="459.7" width="26" height="12.3" rx="4" fill="url(#bar)" style="animation:k26 14.0s infinite"/>
 <rect class="b" x="797.8" y="410.5" width="26" height="61.5" rx="4" fill="url(#bar)" style="animation:k27 14.0s infinite"/>
 <rect class="b" x="840.6" y="459.7" width="26" height="12.3" rx="4" fill="url(#bar)" style="animation:k28 14.0s infinite"/>
-<rect class="b" x="883.4" y="453.5" width="26" height="18.5" rx="4" fill="url(#bar)" style="animation:k29 14.0s infinite"/>
+<rect class="b" x="883.4" y="447.4" width="26" height="24.6" rx="4" fill="url(#bar)" style="animation:k29 14.0s infinite"/>
 <rect class="b" x="926.2" y="465.8" width="26" height="6.2" rx="4" fill="url(#bar)" style="animation:k30 14.0s infinite"/>
 <rect class="b" x="969.1" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k31 14.0s infinite"/>
 <rect class="b" x="1011.9" y="465.8" width="26" height="6.2" rx="4" fill="url(#bar)" style="animation:k32 14.0s infinite"/>
