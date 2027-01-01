@@ -225,30 +225,30 @@ text{font-family:'Segoe UI Variable Display','Segoe UI','SF Pro Display',Inter,s
 </g>
 
 <!-- 24 Hour Bars -->
-<rect class="b" x="112.4" y="465.3" width="26" height="6.7" rx="4" fill="url(#bar)" style="animation:k11 14.0s infinite"/>
+<rect class="b" x="112.4" y="465.8" width="26" height="6.2" rx="4" fill="url(#bar)" style="animation:k11 14.0s infinite"/>
 <rect class="b" x="155.2" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k12 14.0s infinite"/>
 <rect class="b" x="198.1" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k13 14.0s infinite"/>
 <rect class="b" x="240.9" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k14 14.0s infinite"/>
-<rect class="b" x="283.8" y="465.3" width="26" height="6.7" rx="4" fill="url(#bar)" style="animation:k15 14.0s infinite"/>
+<rect class="b" x="283.8" y="465.8" width="26" height="6.2" rx="4" fill="url(#bar)" style="animation:k15 14.0s infinite"/>
 <rect class="b" x="326.6" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k16 14.0s infinite"/>
 <rect class="b" x="369.4" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k17 14.0s infinite"/>
 <rect class="b" x="412.3" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k18 14.0s infinite"/>
-<rect class="b" x="455.1" y="438.7" width="26" height="33.3" rx="4" fill="url(#bar)" style="animation:k19 14.0s infinite"/>
+<rect class="b" x="455.1" y="441.2" width="26" height="30.8" rx="4" fill="url(#bar)" style="animation:k19 14.0s infinite"/>
 <rect class="b" x="497.9" y="392.0" width="26" height="80.0" rx="4" fill="url(#barPeak)" style="animation:k20 14.0s infinite"/>
-<rect class="b" x="540.8" y="392.0" width="26" height="80.0" rx="4" fill="url(#bar)" style="animation:k21 14.0s infinite"/>
-<rect class="b" x="583.6" y="418.7" width="26" height="53.3" rx="4" fill="url(#bar)" style="animation:k22 14.0s infinite"/>
+<rect class="b" x="540.8" y="398.2" width="26" height="73.8" rx="4" fill="url(#bar)" style="animation:k21 14.0s infinite"/>
+<rect class="b" x="583.6" y="422.8" width="26" height="49.2" rx="4" fill="url(#bar)" style="animation:k22 14.0s infinite"/>
 <rect class="b" x="626.4" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k23 14.0s infinite"/>
-<rect class="b" x="669.2" y="425.3" width="26" height="46.7" rx="4" fill="url(#bar)" style="animation:k24 14.0s infinite"/>
-<rect class="b" x="712.1" y="458.7" width="26" height="13.3" rx="4" fill="url(#bar)" style="animation:k25 14.0s infinite"/>
+<rect class="b" x="669.2" y="428.9" width="26" height="43.1" rx="4" fill="url(#bar)" style="animation:k24 14.0s infinite"/>
+<rect class="b" x="712.1" y="459.7" width="26" height="12.3" rx="4" fill="url(#bar)" style="animation:k25 14.0s infinite"/>
 <rect class="b" x="754.9" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k26 14.0s infinite"/>
-<rect class="b" x="797.8" y="458.7" width="26" height="13.3" rx="4" fill="url(#bar)" style="animation:k27 14.0s infinite"/>
-<rect class="b" x="840.6" y="452.0" width="26" height="20.0" rx="4" fill="url(#bar)" style="animation:k28 14.0s infinite"/>
-<rect class="b" x="883.4" y="452.0" width="26" height="20.0" rx="4" fill="url(#bar)" style="animation:k29 14.0s infinite"/>
+<rect class="b" x="797.8" y="459.7" width="26" height="12.3" rx="4" fill="url(#bar)" style="animation:k27 14.0s infinite"/>
+<rect class="b" x="840.6" y="453.5" width="26" height="18.5" rx="4" fill="url(#bar)" style="animation:k28 14.0s infinite"/>
+<rect class="b" x="883.4" y="453.5" width="26" height="18.5" rx="4" fill="url(#bar)" style="animation:k29 14.0s infinite"/>
 <rect class="b" x="926.2" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k30 14.0s infinite"/>
 <rect class="b" x="969.1" y="470.0" width="26" height="2.0" rx="2" fill="url(#bar)" style="animation:k31 14.0s infinite"/>
-<rect class="b" x="1011.9" y="465.3" width="26" height="6.7" rx="4" fill="url(#bar)" style="animation:k32 14.0s infinite"/>
-<rect class="b" x="1054.8" y="465.3" width="26" height="6.7" rx="4" fill="url(#bar)" style="animation:k33 14.0s infinite"/>
-<rect class="b" x="1097.6" y="465.3" width="26" height="6.7" rx="4" fill="url(#bar)" style="animation:k34 14.0s infinite"/>
+<rect class="b" x="1011.9" y="465.8" width="26" height="6.2" rx="4" fill="url(#bar)" style="animation:k32 14.0s infinite"/>
+<rect class="b" x="1054.8" y="465.8" width="26" height="6.2" rx="4" fill="url(#bar)" style="animation:k33 14.0s infinite"/>
+<rect class="b" x="1097.6" y="465.8" width="26" height="6.2" rx="4" fill="url(#bar)" style="animation:k34 14.0s infinite"/>
 
 <text x="125.4" y="492" text-anchor="middle" font-size="11" fill="#8B94B3">00</text>
 <text x="253.9" y="492" text-anchor="middle" font-size="11" fill="#8B94B3">03</text>
